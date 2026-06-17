@@ -1,0 +1,25 @@
+namespace example
+
+service Calculator {
+    Add(i32 a, i32 b) -> i32
+    Subtract(i32 a, i32 b) -> i32
+    Multiply(i64 a, i64 b) -> i64
+    Divide(f64 a, f64 b) -> f64
+    Greet(string name) -> string
+    GetUser(i64 id) -> User
+    SlowAdd(i32 a, i32 b, i32 delay_ms) -> i32
+    BatchAdd(list<i32> nums) -> i64
+}
+
+struct User {
+    i64 id
+    string name
+    i32 age
+    string email
+}
+
+enum Status {
+    OK = 0
+    NOT_FOUND = 1
+    INTERNAL_ERROR = 2
+}
